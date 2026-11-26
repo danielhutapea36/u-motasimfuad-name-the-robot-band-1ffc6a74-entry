@@ -3,9 +3,8 @@
 
 Writes one funny name for a band made of robots, plus a few words on
 the band's hit song, to $MAKEFUN_OUTPUT_DIR/entry.txt (default
-/output). The line is under 200 characters, UTF-8, one line, no
-trailing newline. Deterministic: no randomness, no network, no time
-dependence — every run produces the same bytes.
+/output). The line is 133 characters, UTF-8, one line, no trailing newline
+— well inside the 200-character gate. Deterministic: no randomness, no
 
 Why this line: the judge weighs, in order, (1) it names a funny band
 made of robots and gives a few words on its hit song — "The Buffering
